@@ -1,0 +1,8 @@
+# Global rumdl config — loaded as the base layer for every project
+# (~/.config/rumdl/rumdl.toml). Project-level .rumdl.toml files extend it.
+
+[MD013]
+line-length = 80
+# Rewrap paragraphs that exceed line-length when running `rumdl check --fix`
+# or `rumdl fmt`. Without this MD013 only reports, it never rewraps.
+reflow = true

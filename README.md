@@ -32,7 +32,7 @@ brew install neovim tmux starship ripgrep fd
    ./setup.sh
    ```
 
-   It symlinks `nvim/` → `~/.config/nvim`, `tmux/.tmux.conf` → `~/.tmux.conf`, and `starship/starship.toml` → `~/.config/starship.toml`, then checks the required tools above and prints the `brew install` line for anything missing. It's idempotent (safe to re-run) and refuses to clobber a pre-existing non-empty `init.lua`, `init.vim`, `.tmux.conf`, or `starship.toml` — back the file up and re-run if it warns.
+   It symlinks `nvim/` → `~/.config/nvim`, `tmux/.tmux.conf` → `~/.tmux.conf`, `starship/starship.toml` → `~/.config/starship.toml`, and `rumdl/rumdl.toml` → `~/.config/rumdl/rumdl.toml`, then checks the required tools above and prints the `brew install` line for anything missing. It's idempotent (safe to re-run) and refuses to clobber a pre-existing non-empty `init.lua`, `init.vim`, `.tmux.conf`, or `starship.toml` — back the file up and re-run if it warns.
 
 3. Hook Starship into your shell. The setup script tells you exactly what to paste; for reference:
 
@@ -58,6 +58,7 @@ brew install neovim tmux starship ripgrep fd
   - `fzf.lua` — `junegunn/fzf` + `fzf.vim`.
 - `tmux/.tmux.conf` — terminal defaults (mouse off), the tmux side of seamless Vim/tmux Ctrl-h/j/k/l navigation, and TPM-managed session persistence (tmux-resurrect + tmux-continuum).
 - `starship/starship.toml` — Starship prompt config. Reloads automatically on the next prompt render — no command needed.
+- `rumdl/rumdl.toml` — global [rumdl](https://github.com/rvben/rumdl) Markdown linter config, loaded as the base layer under any project `.rumdl.toml`. Sets an 80-column limit and `reflow = true` so `rumdl fmt` / `rumdl check --fix` rewrap long paragraphs.
 - `scripts/` — source-or-standalone helpers used by `setup.sh`: `starship.sh` (binary install + shell wiring) and `tmux.sh` (TPM clone, headless plugin install, persistent-history wiring).
 - `git/gitignore_global` — global gitignore (symlinked to `~/.gitignore_global`, wired via `core.excludesfile`); keeps `Session.vim` out of `git status` everywhere.
 
