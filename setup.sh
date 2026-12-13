@@ -289,7 +289,6 @@ check_deps() {
   check_login_sources_bashrc
   wire_starship_shell_init
   wire_history_persistence
-  printf '    Optional: install the himalaya CLI if you use the himalaya-vim plugin.\n'
 }
 
 main() {

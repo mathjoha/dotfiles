@@ -9,7 +9,6 @@ Personal Neovim ([LazyVim](https://www.lazyvim.org/)), tmux, and [Starship](http
 - [Starship](https://starship.rs/)
 - git, curl, a C compiler (for Treesitter), and [ripgrep](https://github.com/BurntSushi/ripgrep) + [fd](https://github.com/sharkdp/fd) (LazyVim defaults expect them)
 - A [Nerd Font](https://www.nerdfonts.com/) set as your terminal font (LazyVim *and* Starship use font icons)
-- Optional: [`himalaya`](https://github.com/pimalaya/himalaya) CLI — needed for the email plugin to actually do anything
 
 On macOS:
 
@@ -54,7 +53,6 @@ brew install neovim tmux starship ripgrep fd
 
 - `nvim/` — Neovim config layered on LazyVim. Custom plugins live in `nvim/lua/plugins/`:
   - `tmux.lua` — `vim-tmux-navigator` for Ctrl-h/j/k/l pane navigation (paired with `tmux/.tmux.conf`).
-  - `himalaya.lua` — `himalaya-vim` email client.
   - `fzf.lua` — `junegunn/fzf` + `fzf.vim`.
 - `tmux/.tmux.conf` — terminal defaults (mouse off), the tmux side of seamless Vim/tmux Ctrl-h/j/k/l navigation, and TPM-managed session persistence (tmux-resurrect + tmux-continuum).
 - `starship/starship.toml` — Starship prompt config. Reloads automatically on the next prompt render — no command needed.
