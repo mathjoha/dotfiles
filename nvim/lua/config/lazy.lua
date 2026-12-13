@@ -13,6 +13,8 @@ require("lazy").setup({
     { "LazyVim/LazyVim", import = "lazyvim.plugins" },
     -- Import pre-configured languages (Python)
     { import = "lazyvim.plugins.extras.lang.python" },
+    -- Extract function/variable via treesitter (fills Pyrefly's gaps)
+    { import = "lazyvim.plugins.extras.editor.refactoring" },
     -- Import user custom plugins
     { import = "plugins" },
   },
